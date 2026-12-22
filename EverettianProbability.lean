@@ -106,6 +106,8 @@ import EverettianProbability.Audit.BornVersusRenormalizedFourthPower
 import EverettianProbability.Rivals.SupportAgreement
 import EverettianProbability.Confirmation.DiscriminationRate
 import EverettianProbability.Audit.DiscriminationRate
+import EverettianProbability.OrdinalBorn.Nonvacuity
+import EverettianProbability.Audit.OrdinalBorn
 
 /-!
 **FR.** Point d'entree du paquet `EverettianProbability`. Il importe, dans
