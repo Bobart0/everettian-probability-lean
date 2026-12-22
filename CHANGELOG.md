@@ -2,6 +2,22 @@
 
 ## [Unreleased]
 
+### Ajouté
+
+- `OrdinalBorn` : théorème ordinal `ordinal_born`. Sous transitivité,
+  corrélation, localité et dominance stricte, le poids le plus grand est
+  strictement mieux classé, entre événements copiables d'une même histoire.
+  Modèle concret, témoin négatif et audit d'axiomes inclus. Portée et limites :
+  `docs/ORDINAL_BORN.md`.
+
+### Added
+
+- `OrdinalBorn`: ordinal theorem `ordinal_born`. Under transitivity,
+  correlation, locality and strict dominance, the larger weight is strictly
+  higher ranked, between copyable events of one history. Concrete model,
+  negative witness and axiom audit included. Scope and limits:
+  `docs/ORDINAL_BORN.md`.
+
 ## [2.4.0-journal-audit] - 2026-08-26
 
 ### Ajouté
